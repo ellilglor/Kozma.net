@@ -221,6 +221,8 @@ public partial class FindLogs(IMemoryCache cache,
             exceptions.Add("PLATE");
         if (items[0].Contains("cozzzy", StringComparison.OrdinalIgnoreCase) && !items[0].Contains("tech", StringComparison.OrdinalIgnoreCase)) 
             exceptions.Add("TECH");
+        if (items.Any(item => item.Equals("avenger", StringComparison.OrdinalIgnoreCase)))
+            exceptions.Add("HELM");
 
         return exceptions;
     }
